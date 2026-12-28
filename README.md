@@ -1,4 +1,4 @@
-# **Kodi Repo's**
+# **Kodi Repos**
 
 A collection of Kodi Repo's with Addons I use and love. Putting them here so it is easily accessed when installing or setting up a new Kodi setup.
 
