@@ -7,7 +7,7 @@ from urllib.parse import quote
 import xml.etree.ElementTree as ET
 
 # ---- Texts you can change ----
-TITLE = "Kodi Repo's"
+TITLE = "Kodi Repos"
 SUBLINE = ("Fav's and used by", "eXtreMesh", "https://ramesh.my")
 CREDIT = "Full credit to owners of repo's and all their awesome Addons."
 SOURCE_NAME = "eXtreMesh"                    # the name people give the source in Kodi
