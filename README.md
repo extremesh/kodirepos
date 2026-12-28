@@ -1,5 +1,11 @@
-# Kodi Repo's
+# **Kodi Repo's**
 
-The page: https://extremesh.github.io/kodirepos/
+A collection of Kodi Repo's with Addons I use and love. Putting them here so it is easily accessed when installing or setting up a new repo.
 
-Put a repo zip in this folder, next to `build.py`, and the page updates by itself. Replacing or deleting a zip does the same.
+Full credit to owners of repo's and all their awesome Addons.
+
+<br>
+
+**Start by going here (or add to Kodi):**
+
+**<https://extremesh.github.io/kodirepos/>**
